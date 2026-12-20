@@ -79,6 +79,10 @@ h2 em{font-style:italic}
 .d-item p{margin:0;color:var(--soft)}
 .d-item .link{display:inline-block;margin-top:18px;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;font-weight:500;text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:3px;color:var(--ink)}
 
+.palette{display:grid;grid-template-columns:repeat(3,56px);justify-content:center;gap:14px 18px;margin-top:22px}
+.sw{display:flex;flex-direction:column;align-items:center;gap:6px;width:56px}
+.sw i{display:block;width:36px;height:36px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.sw small{font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:center;line-height:1.2}
 /* gallery */
 .gallery{padding:clamp(56px,9vw,110px) 0}
 .grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;max-width:1240px;margin:0 auto;padding:0 12px}
@@ -214,8 +218,9 @@ footer a{color:#E9E4DA}
         </div>
         <div class="d-item">
           <p class="label">Dress code</p>
-          <h3>Garden<br>formal</h3>
-          <p>Soft neutrals, sage and earthy tones are welcome.</p>
+          <h3>Garden<br>semi-formal</h3>
+          <p>Think soft neutrals, warm browns and blush pinks.</p>
+          <div class="palette" aria-label="Suggested colours: ivory, oat, taupe, mocha, blush and dusty rose"><span class="sw"><i style="background:#F3EDE3"></i><small>Ivory</small></span><span class="sw"><i style="background:#DCCBB4"></i><small>Oat</small></span><span class="sw"><i style="background:#B59A7E"></i><small>Taupe</small></span><span class="sw"><i style="background:#7B5B46"></i><small>Mocha</small></span><span class="sw"><i style="background:#E6C5BE"></i><small>Blush</small></span><span class="sw"><i style="background:#C9958F"></i><small>Dusty rose</small></span></div>
         </div>
       </div>
     </div>
@@ -284,7 +289,7 @@ footer a{color:#E9E4DA}
         <h2>Questions</h2>
       </div>
       <div class="reveal">
-        <details><summary>What should I wear?</summary><p>Garden formal. Think soft neutrals, sage and earthy tones, and shoes you can comfortably walk the garden in.</p></details>
+        <details><summary>What should I wear?</summary><p>Garden semi-formal: a dress, a nice blouse or a shirt with smart trousers is perfect, no suit or gown needed. We'd love to see soft neutrals, warm browns and blush pinks, and shoes you can comfortably walk the garden in.</p><div class="palette" style="justify-content:start;margin:0 0 24px" aria-hidden="true"><span class="sw"><i style="background:#F3EDE3"></i><small>Ivory</small></span><span class="sw"><i style="background:#DCCBB4"></i><small>Oat</small></span><span class="sw"><i style="background:#B59A7E"></i><small>Taupe</small></span><span class="sw"><i style="background:#7B5B46"></i><small>Mocha</small></span><span class="sw"><i style="background:#E6C5BE"></i><small>Blush</small></span><span class="sw"><i style="background:#C9958F"></i><small>Dusty rose</small></span></div></details>
         <details><summary>Can I bring a plus-one?</summary><p>We've kept our celebration intimate, so please RSVP only for the guests named on your invitation.</p></details>
         <details><summary>How do I get there?</summary><p>HortPark is at 33 Hyderabad Road, off Alexandra Road. Tap <a href="#details">Get directions</a> for a map, or message us if you need help arranging a ride.</p></details>
         <details><summary>When should I reply by?</summary><p>Please let us know by <span id="rsvpBy2"></span> so we can finalise seating and catering.</p></details>
