@@ -90,6 +90,20 @@ h2 em{font-style:italic}
 .sw{display:flex;flex-direction:column;align-items:center;gap:6px;width:56px}
 .sw i{display:block;width:36px;height:36px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
 .sw small{font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:center;line-height:1.2}
+.timeline{margin-top:64px}
+.timeline ol{list-style:none;margin:28px auto 0;padding:0;max-width:980px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));position:relative}
+.timeline ol::before{content:"";position:absolute;left:8%;right:8%;top:7px;height:1px;background:var(--line)}
+.timeline li{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;padding:0 6px;text-align:center}
+.timeline li::before{content:"";width:15px;height:15px;border-radius:50%;background:var(--paper);border:1px solid var(--ink);margin-bottom:10px;position:relative;z-index:1}
+.timeline time{font-family:var(--serif);font-size:1.45rem;line-height:1}
+.timeline span{font-size:.86rem;color:var(--soft);line-height:1.4}
+@media (max-width:760px){
+  .timeline ol{grid-template-columns:1fr;max-width:300px;gap:22px}
+  .timeline ol::before{left:7px;right:auto;top:8px;bottom:8px;width:1px;height:auto}
+  .timeline li{flex-direction:row;align-items:baseline;gap:16px;text-align:left;padding:0}
+  .timeline li::before{margin:0;flex:0 0 15px;align-self:center}
+  .timeline time{min-width:78px;font-size:1.3rem}
+}
 /* gallery */
 .gallery{padding:clamp(56px,9vw,110px) 0}
 .grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;max-width:1240px;margin:0 auto;padding:0 12px}
@@ -232,6 +246,17 @@ footer a{color:#E9E4DA}
           <div class="palette" aria-label="Suggested colours: ivory, oat, taupe, mocha, blush and dusty rose"><span class="sw"><i style="background:#F3EDE3"></i><small>Ivory</small></span><span class="sw"><i style="background:#DCCBB4"></i><small>Oat</small></span><span class="sw"><i style="background:#B59A7E"></i><small>Taupe</small></span><span class="sw"><i style="background:#7B5B46"></i><small>Mocha</small></span><span class="sw"><i style="background:#E6C5BE"></i><small>Blush</small></span><span class="sw"><i style="background:#C9958F"></i><small>Dusty rose</small></span></div>
         </div>
       </div>
+      <div class="timeline reveal">
+        <p class="label">The evening</p>
+        <ol>
+          <li><time>4:00 PM</time><span>Arrival &amp; reception</span></li>
+          <li><time>4:45 PM</time><span>Guests seated</span></li>
+          <li><time>5:00 PM</time><span>Our entrance &amp; dinner</span></li>
+          <li><time>6:15 PM</time><span>Yam seng toast</span></li>
+          <li><time>6:30 PM</time><span>Live music &amp; celebrations</span></li>
+          <li><time>7:30 PM</time><span>Farewell</span></li>
+        </ol>
+      </div>
     </div>
   </section>
 
@@ -310,7 +335,7 @@ footer a{color:#E9E4DA}
   <section class="family" id="family">
     <div class="wrap reveal">
       <p class="label">For our family · 致亲友 · မိသားစုအတွက်</p>
-      <p class="zh" lang="zh-Hans">诚挚邀请您出席我们的婚宴<br>2027年4月10日（星期六）晚上6点30分<br>园艺林 · 多功能厅<br>期待您的光临</p>
+      <p class="zh" lang="zh-Hans">诚挚邀请您出席我们的婚宴<br>2027年4月10日（星期六）下午4点<br>园艺林 · 多功能厅<br>期待您的光临</p>
       <p class="names zh" lang="zh-Hans" style="font-size:1.15rem;color:var(--ink)">詠渝 · 幸财 敬邀</p>
       <p class="my" lang="my">ကျွန်ုပ်တို့၏ မင်္ဂလာ ညစာစားပွဲသို့ ကြွရောက်ချီးမြှင့်ပေးပါရန် လေးစားစွာ ဖိတ်ကြားအပ်ပါသည်။</p>
       <p class="names my" lang="my" style="color:var(--ink)">Yong Yu · စိုးပိုင်ဇော်</p>
@@ -329,9 +354,9 @@ footer a{color:#E9E4DA}
 const CONFIG = {
   bride: 'Yong Yu', groom: 'Lawrence',
   SCRIPT_URL: '',                       // Apps Script Web App URL (ends in /exec)
-  time: 'Dinner reception at 6:30 PM',
-  start: '2027-04-10T18:30:00+08:00',
-  end:   '2027-04-10T22:30:00+08:00',
+  time: 'Reception from 4:00 PM',
+  start: '2027-04-10T16:00:00+08:00',
+  end:   '2027-04-10T19:30:00+08:00',
   rsvpBy: '28 February 2027',
   maxPax: 4,
   diet: ['Vegetarian', 'No beef', 'No pork', 'No seafood'],
